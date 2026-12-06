@@ -1,0 +1,4 @@
+submission: 01a24be3-daf6-72ef-8c3f-9530ef1ad74b
+competition: u-moni-craft-out-of-office-out-of-patience-39d14d91
+title: Patient Eclipse
+commit: 6130d31c7138c289d88a7851f8be0751999e98d2
